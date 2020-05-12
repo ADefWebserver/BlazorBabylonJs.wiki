@@ -1,3 +1,3 @@
 Welcome to the BlazorBabylonJs wiki!
 
-[Architecture] 
+[[Architecture](https://github.com/ADefWebserver/BlazorBabylonJs/wiki/Architecture)] 
